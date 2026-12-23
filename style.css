@@ -438,6 +438,61 @@ TSM-GABON - DESIGN INSTITUTIONNEL
         margin: 10px auto;
         vertical-align: inline-block;
         }
+        .fh-gallery {
+            display: flex;
+            justify-content: center;
+            align-items: center; 
+            gap: 15px;
+            border-radius: wrap;
+            }
+            .fh-gallery img {
+                width: 45%;
+                height: 180px;
+                object-fit: cover;
+                border-radius: 8px;
+                }
+                /* Galerie photos - TSM GABOM */
+                .galerie-images {
+                    display: grid;
+                    grid-template-columns: repeat(2, 1fr);
+                    gap: 18px;
+                    width: 100%;
+                    margin: 20px 0;
+                    }
+                    .galerie-images img {
+                        width: 100%;
+                        height: 220px;
+                        object-fit: cover;
+                        border-radius: 16px;
+                        display: block;
+                        }
+                        /* Presentation des projets */
+                        .projet {
+                            background: #FFFFFF;
+                            border-radius: 18px;
+                            padding: 20px;
+                            margin-bottom: 25px;
+                            box-shadow: 0 3px 12px rgba(0, 0, 0, 0);
+                            }
+                            .projet h3 {
+                                color: #142E24;
+                                margin-bottom: 15px;
+                                }
+                                /* Telephones */
+                                @media (max-width: 600px) {
+                                    .galerie-images {
+                                        grid-template-columns: 1fr;
+                                        }
+                                        .galerie-images img {
+                                            height: 200px;
+                                            }
+                                            }
+
+
+
+
+
+
 
 
     
